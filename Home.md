@@ -7,6 +7,7 @@ example of game make with :
 - [Laser'n Monster](https://ailten.itch.io/lasernmonster)
 - [Tackin](https://ailten.itch.io/tackin)
 - [Garlic Dungeon](https://ailten.itch.io/garlic-dungeon)
+- [Laser Bounce](https://ailten.itch.io/laser-bounce)
 
 The start point is the index.html : load all script js and execute the main function.
 initialising the canvas, inputs, levels, audio, update... etc.
